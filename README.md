@@ -2,17 +2,19 @@
 
 An offline lineup viewer for your second monitor. Keep two smoke sheets open during freeze time, match your spawn to the numbered aim point, and switch maps with a single key.
 
-**[Download Insta Smokes](https://github.com/rokas-c/cs2-insta-smokes/raw/refs/heads/main/Insta%20Smokes.html)** · [Keyboard shortcuts](#keyboard-shortcuts) · [Lineup credits](#lineup-credits)
+**[Download for Windows (.zip)](https://github.com/rokas-c/cs2-insta-smokes/archive/refs/heads/main.zip)** · [HTML only](https://github.com/rokas-c/cs2-insta-smokes/raw/refs/heads/main/Insta%20Smokes.html) · [Keyboard shortcuts](#keyboard-shortcuts)
 
 ![Mirage Top Mid sheet with five spawn positions and their matching aim points](images/mirage.jpg)
 
 ## Get started
 
-1. Download **Insta Smokes.html** and open it in a desktop browser. The file includes all 42 sheets and works offline.
-2. Move the window to your second monitor. Press **Q** to try the Mirage preset with Top Mid and Window.
+1. Download the Windows ZIP, extract it, then double-click **Open Instas.exe**. Keep **Insta Smokes.html** beside the launcher. All 42 sheets are embedded in the HTML.
+2. With Brave installed in its standard location, the launcher opens an app window and maximizes it on a secondary monitor when available. Otherwise, it opens the HTML in your default browser. Press **Q** to try the Mirage preset with Top Mid and Window.
 3. Press **/** to search by map, destination or side. Try `ancient t`, `anubis ct` or `monster`. Press **Enter** to open the first result.
 
 The library covers Ancient, Anubis, Cache, Dust II, Inferno, Mirage, Nuke and Overpass. Use **Add image** to bring in your own screenshots.
+
+**Browser option** — The Windows launcher is unsigned. You can also download the HTML alone and open it directly in a desktop browser on any platform. The [launcher source](launcher/launcher.cs) is included for review.
 
 ## Set up a portrait monitor
 
